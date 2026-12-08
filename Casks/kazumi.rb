@@ -1,14 +1,14 @@
 cask "kazumi" do
-  version "2.4.8"
+  version "2.4.9"
 
   on_arm do
     url "https://github.com/Predidit/Kazumi/releases/download/#{version}/Kazumi_macos_#{version}.dmg"
-    sha256 "14335645f3ecf04bc606ad48face38ec78a8609b4ad99e5224e872de024ba939"
+    sha256 "03857deb03ef30685eda4159ad0f3e334290e92aaea5db6cd2937c068ab67380"
   end
 
   on_intel do
     url "https://github.com/Predidit/Kazumi/releases/download/#{version}/Kazumi_macos_#{version}.dmg"
-    sha256 "14335645f3ecf04bc606ad48face38ec78a8609b4ad99e5224e872de024ba939"
+    sha256 "03857deb03ef30685eda4159ad0f3e334290e92aaea5db6cd2937c068ab67380"
   end
 
   name "Kazumi"
