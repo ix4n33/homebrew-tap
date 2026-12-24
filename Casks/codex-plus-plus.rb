@@ -1,14 +1,14 @@
 cask "codex-plus-plus" do
-  version "2.9.16"
+  version "2.9.19"
 
   on_arm do
     url "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v#{version}/CodexPlusPlus-#{version}-macos-universal.dmg"
-    sha256 "310e908866e27d2de87eb82698a117cb2963ce9dd6137b0567ea4d8ac609220c"
+    sha256 "c096862c293d522432e0060d877225c83d8d5e9aded351bf0498eef2e7eb0dac"
   end
 
   on_intel do
     url "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v#{version}/CodexPlusPlus-#{version}-macos-universal.dmg"
-    sha256 "310e908866e27d2de87eb82698a117cb2963ce9dd6137b0567ea4d8ac609220c"
+    sha256 "c096862c293d522432e0060d877225c83d8d5e9aded351bf0498eef2e7eb0dac"
   end
 
   name "Codex++"
