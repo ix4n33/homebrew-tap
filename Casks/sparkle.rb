@@ -1,8 +1,8 @@
 cask "sparkle" do
-  version "1.26.11"
+  version "1.26.12"
 
   on_arm do
-    sha256 "ac1278aedacc706bb1ec3b79440762ff74c7f6b2a11814d3691e0e873a980f8c"
+    sha256 "b82a3a1800d388964aa5a3fb9f75493408297e0e08fb9eb05dd42d03fc08f2a1"
 
     url "https://github.com/xishang0128/sparkle/releases/download/#{version}/sparkle-macos-#{version}-arm64.pkg"
   end
